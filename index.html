@@ -43,6 +43,12 @@ h2{font-size:clamp(1.8rem,3.5vw,2.7rem);margin:0 0 10px}
 .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
 .gallery img{width:100%;height:220px;object-fit:cover;border-radius:10px}
 footer{text-align:center;padding:28px 5%;background:#100807;color:#ddc8b7}
+/* Added cooking videos only */
+.cooking-videos{max-width:1250px;margin:auto;padding:54px 5%}
+.cooking-video-list{display:grid;gap:24px}
+.cooking-video-item{background:#321712;border:1px solid #7a4c35;border-radius:12px;overflow:hidden}
+.cooking-video-item h3{color:var(--gold);margin:0;padding:14px 18px}
+.cooking-video-item video{display:block;width:100%;max-height:520px;object-fit:cover;background:#170e0c}
 @media(max-width:650px){nav{justify-content:center;text-align:center}.links{justify-content:center;gap:10px}.hero{min-height:460px;background-position:62% center}.hero-inner{padding:60px 6%}.card img{height:165px}}
 </style>
 </head>
@@ -61,6 +67,15 @@ footer{text-align:center;padding:28px 5%;background:#100807;color:#ddc8b7}
 <p>Flame-grilled chicken, juicy burgers, delicious pizzas and Chinese favourites, all in one place.</p>
 <a class="btn" href="https://deliveroo.co.uk/menu/london/shepherds-bush/roosters-grill" target="_blank" rel="noopener noreferrer">Order Online</a><a class="btn secondary" href="#menu">View Menu</a>
 </div></div>
+<!-- Added cooking videos: files must be in the videos folder -->
+<section class="cooking-videos" aria-label="Cooking videos">
+<div class="eyebrow">Fresh from the kitchen</div><h2>See Our Food in Action</h2>
+<div class="cooking-video-list">
+<div class="cooking-video-item"><h3>Grilled Chicken</h3><video autoplay muted loop playsinline controls preload="metadata"><source src="videos/chicken.mp4" type="video/mp4"></video></div>
+<div class="cooking-video-item"><h3>Burgers</h3><video autoplay muted loop playsinline controls preload="metadata"><source src="videos/burger.mp4" type="video/mp4"></video></div>
+<div class="cooking-video-item"><h3>Pizza</h3><video autoplay muted loop playsinline controls preload="metadata"><source src="videos/pizza.mp4" type="video/mp4"></video></div>
+<div class="cooking-video-item"><h3>Chinese Noodles</h3><video autoplay muted loop playsinline controls preload="metadata"><source src="videos/noodles.mp4" type="video/mp4"></video></div>
+</div></section>
 <section id="menu">
 <div class="eyebrow">Discover our food</div><h2>Explore Our Menu</h2>
 <p class="lead">Choose a category to explore our favourites.</p>
